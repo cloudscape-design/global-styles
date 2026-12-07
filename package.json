@@ -34,7 +34,7 @@
     "@eslint/js": "^9.20.0",
     "@testing-library/jest-dom": "^6.6.3",
     "@tony.ganchev/eslint-plugin-header": "^3.3.1",
-    "@typescript-eslint/eslint-plugin": "^8.24.1",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@vitest/coverage-istanbul": "^4.1.8",
     "eslint": "^9.20.1",
     "eslint-config-prettier": "^10.1.8",
@@ -46,7 +46,7 @@
     "normalize.css": "^8.0.1",
     "prettier": "^3.5.1",
     "typescript": "^5.7.3",
-    "typescript-eslint": "^8.24.1",
+    "typescript-eslint": "^8.74.0",
     "vitest": "^4.1.11"
   },
   "lint-staged": {
